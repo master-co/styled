@@ -3,9 +3,8 @@
 
 <p align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/33840671/205238939-3cf526f7-8d92-4fa0-8ca3-6c7e4c545f9c.svg">
-        <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/33840671/205238945-3295c4f5-a88a-4b58-bca9-770fe7bf894e.svg">
-        <img alt="Master" src="https://user-images.githubusercontent.com/33840671/205238945-3295c4f5-a88a-4b58-bca9-770fe7bf894e.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/master-co/styled/main/assets/brand/master-github-dark.png">
+      <img alt="Master" src="https://raw.githubusercontent.com/master-co/styled/main/assets/brand/master-github-light.png" width="100%">
     </picture>
 </p>
 <p align="center">Create reusable and extensible styled elements in one line</p>
